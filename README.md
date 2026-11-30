@@ -21,6 +21,16 @@ Before AI, I spent **16 years at a pharmaceutical distributor in Argentina**, in
 | [**Timonel**](https://github.com/javi2481/timonel) | PaddleX detectors (objects, faces, pose, vehicles) over a single photo. Toggle layers and see what each adds | Docker · FastAPI |
 | [**Amanuense**](https://github.com/javi2481/Amanuense) | PDF or image to Markdown with VLMs via Hugging Face Inference Providers, with A/B comparison | Python · Hugging Face |
 
+## Evidence: measured, not claimed
+
+| What | Result | Repo |
+|---|---|---|
+| Hybrid RAG (BM25 + Pinecone Serverless) over the FastAPI docs, evaluated on a golden set | **Recall@5 = 1.00 · Precision@5 = 0.84**, metrics under test in CI | [pre-entrega-4-rag-pinecone](https://github.com/javi2481/pre-entrega-4-rag-pinecone) |
+| Spanish RAG over Latin American literature, two chunking strategies compared with hit@k | Without RAG: 6/10 correct and 3 invented facts. **With RAG: 9/10 correct, 0 invented** | [rag-literatura-latinoamericana](https://github.com/javi2481/rag-literatura-latinoamericana) |
+| YOLO11 fine-tuned on a custom class not in COCO (dataset built and annotated in Roboflow) | **mAP@50-95 = 0.698** on validation (best of two configurations) | [detector-gorras-yolo11](https://github.com/javi2481/detector-gorras-yolo11) |
+| Conversational replenishment with deterministic order quantities | pytest goldens / evals in CI, no live LLM needed | [SupplyMate](https://github.com/javi2481/SupplyMate) |
+| Validated structured extraction from raw technical text | Pydantic schemas with `with_structured_output` and retries | [technical-entity-pipeline](https://github.com/javi2481/technical-entity-pipeline) |
+
 ## How I work
 
 1. **Discovery:** map the real workflow and the documents behind it with the people who run it.
@@ -32,7 +42,7 @@ Before AI, I spent **16 years at a pharmaceutical distributor in Argentina**, in
 ## Skills
 
 - **AI:** LLM apps, structured outputs, tool calling, RAG, agents (LangChain, LangGraph), MCP, vector databases, evals
-- **Vision & documents:** OCR (PaddleOCR / PP-OCRv6), PaddleX detectors, vision-language models
+- **Vision & documents:** OCR (PaddleOCR / PP-OCRv6), PaddleX detectors, YOLO fine-tuning, vision-language models
 - **Engineering:** Python, TypeScript, FastAPI, React, Docker, CI, SQL, MongoDB
 - **Automation & data:** n8n, Power BI, ML / NLP fundamentals
 
