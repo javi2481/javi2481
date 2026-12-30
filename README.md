@@ -29,7 +29,7 @@ Before AI, I spent **16 years at a pharmaceutical distributor in Argentina**, in
 | Spanish RAG over Latin American literature, two chunking strategies compared with hit@k | Without RAG: 6/10 correct and 3 invented facts. **With RAG: 9/10 correct, 0 invented** | [rag-literatura-latinoamericana](https://github.com/javi2481/rag-literatura-latinoamericana) |
 | YOLO11 fine-tuned on a custom class not in COCO (dataset built and annotated in Roboflow) | **mAP@50-95 = 0.698** on validation (best of two configurations) | [detector-gorras-yolo11](https://github.com/javi2481/detector-gorras-yolo11) |
 | Conversational replenishment with deterministic order quantities | pytest goldens / evals in CI, no live LLM needed | [SupplyMate](https://github.com/javi2481/SupplyMate) |
-| Validated structured extraction from raw technical text | Pydantic schemas with `with_structured_output` and retries | [technical-entity-pipeline](https://github.com/javi2481/technical-entity-pipeline) |
+| Validated structured extraction from raw technical text | Pydantic schemas with `with_structured_output` and retries | [pre-entrega-2-extraccion-entidades](https://github.com/javi2481/pre-entrega-2-extraccion-entidades) |
 
 ## How I work
 
